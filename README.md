@@ -7,7 +7,7 @@
 I'm interested in 
 * Post-training Multimodal Foundation Models
 * Co-evolution of RL agent and environment for RSI
-* PAgent Safety and Alignment
+* Agent Safety and Alignment
 
 Currently, I'm a 
 * Master's student in Statistics and Data Science @ Yale University
